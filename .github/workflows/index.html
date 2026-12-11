@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hover Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>A Day in the Sky</h1>
+
+  <div id="image">Hover over an image below to display here.</div>
+
+  <div class="thumbs">
+    <img class="preview" src="images/dawn.svg" alt="Dawn: pale orange light over a dark island and calm sea"
+         onmouseover="upDate(this)" onmouseout="undo()">
+    <img class="preview" src="images/noon.svg" alt="Noon: the sun directly overhead in a deep blue sky"
+         onmouseover="upDate(this)" onmouseout="undo()">
+    <img class="preview" src="images/sunset.svg" alt="Sunset: a golden sun touching a purple sea"
+         onmouseover="upDate(this)" onmouseout="undo()">
+    <img class="preview" src="images/dusk.svg" alt="Dusk: navy to magenta sky with the first stars"
+         onmouseover="upDate(this)" onmouseout="undo()">
+    <img class="preview" src="images/night.svg" alt="Night: a pale moon and many stars over a black sea"
+         onmouseover="upDate(this)" onmouseout="undo()">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
